@@ -142,3 +142,45 @@ h1 {
 }
 
 
+@media (min-width: 1110px) {
+  main {
+    max-width: 730px; /* Overrides the 375px limit */
+    overflow: visible; /* Lets the share tooltip pop out */
+  }
+
+  .card {
+    display: flex;
+    flex-direction: row;
+  }
+
+  .card-image {
+    flex: 0 0 285px;
+  }
+
+  .card-image img {
+    height: 100%;
+    border-radius: 16px 0 0 16px;
+  }
+
+  .card-content {
+    padding: 2rem 2.5rem 1.5rem;
+  }
+
+  h1 {
+    font-size: 1.25rem;
+  }
+
+  .card-footer {
+    padding: 0.5rem 0 0;
+  }
+
+
+  .share-link {
+    inset: auto;
+    bottom: 52px;
+    right: -85px;
+    padding: 1rem 2rem;
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+  }
+}
