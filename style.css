@@ -29,7 +29,7 @@ main {
   background-color: white;
   border-radius: 16px;
   box-shadow: 0 20px 30px rgba(0, 0, 0, 0.06);
-  overflow: hidden; /* Clips image corners cleanly on mobile */
+  overflow: hidden; 
 }
 
 .card-image img {
@@ -106,7 +106,7 @@ h1 {
 }
 
 .share-link {
-  display: none; /* Toggled with JS */
+  display: none; 
   position: absolute;
   inset: 0 -2rem 0 -2rem;
   background-color: var(--Very-Dark-Grayish-Blue);
@@ -144,8 +144,8 @@ h1 {
 
 @media (min-width: 1110px) {
   main {
-    max-width: 730px; /* Overrides the 375px limit */
-    overflow: visible; /* Lets the share tooltip pop out */
+    max-width: 730px;
+    overflow: visible; 
   }
 
   .card {
