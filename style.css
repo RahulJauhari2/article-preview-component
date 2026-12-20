@@ -120,7 +120,7 @@ h1 {
   display: flex;
 }
 
-.share-link h5 {
+.share-text {
   text-transform: uppercase;
   letter-spacing: 5px;
   font-weight: 500;
@@ -142,7 +142,7 @@ h1 {
 }
 
 
-@media (min-width: 1110px) {
+@media (min-width: 768px) {
   main {
     max-width: 730px;
     overflow: visible; 
